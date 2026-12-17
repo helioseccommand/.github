@@ -13,30 +13,28 @@
 
 ---
 
-**Heliosphere Security Command** is an open source security platform in active development—built to give defenders parity, peace of mind, and control over security operations for the modern era.
+**Heliosphere Security Command** is an open platform in active development to give defenders parity, piece of mind, and control over security operations for the modern era. 
+
+## Mission
 
 > **Defenders need augmentation. Not broken promises and black-boxes.**
 >
-> We're building an agent-forward platform, openly. Our focus is closing the gaps vendors have created, solving for emerging technologies, reducing noise, and collating platforms—something additive for defenders that subtracts overhead, failed marketing promises, and closed-ecosystem lock-in.
+> We're building an agent-forward platform, openly. It's focus remains on closing the gaps vendors have created, solving for emerging technologies, reducing noise, and collating platforms. The platform evolves as our world evolves. Our mission is to develop a platform that is additive, while subtracting the overhead, failed marketing promises, and broken dreams of closed ecosystems. 
 
----
 
-### `01 //` What We're Building Around
-
-| `01 // EXPERIENCED` | `02 // OPEN` | `03 // EMERGING` |
+| `EXPERIENCE` | `OPENNESS` | `EMERGENCE` |
 | :--- | :--- | :--- |
 | **Built by defenders.** | **Open is more than access.** | **Emerging as everything else does.** |
-| Built by practitioners who've climbed the ranks from security analysts to engineers and architects—defenders by trade, hobby, and craft. Engineered specifically to close real gaps and eliminate closed-ecosystem moats. | More than making the source open and accepting commits, pull requests, and feature requests. It's an open ecosystem and architecture designed to integrate with any toolset, vendor, or platform you already run. | Built from the ground up for the agentic era, where attacks scale faster than traditional security solutions. We're not waiting for market validation or selling you a new module—we're giving you the tools to fight back. |
+| Built by professionals who've climbed the ranks from security analysts to engineers and architects—defenders by trade, hobby, and craft. Engineered specifically to close real gaps and eliminate closed-ecosystem moats. | More than making the source open and accepting commits, pull requests, and feature requests. It's an open ecosystem and architecture designed to integrate with any toolset, vendor, or platform you already run. | Built from the ground up for the agentic era, where attacks scale faster than traditional security solutions. We're not waiting for market validation or selling you a new module. We're giving you the tools to fight back. |
 
 ---
 
-### `02 //` Status & Migration
-
+## Migration Note
 We're actively migrating repositories from our self-hosted lab to GitHub, so it may take some time for everything to show up here. Follow the organization to catch repositories as they land.
 
-### `03 //` Get Involved
+## Get Involved
 
 - **Audit & break it** — Check out the code, red-team it, and run vulnerability hunts. Report security issues responsibly through GitHub's private vulnerability reporting (see [SECURITY.md](../SECURITY.md)).
 - **Contribute** — Open issues, request or build integrations, and submit pull requests (see [CONTRIBUTING.md](../CONTRIBUTING.md)).
 - **License** — Licensed under **GNU GPLv3** (`GPL-3.0`).
-- **Links** — [heliospheresecurity.com](https://heliospheresecurity.com) · [exoatmospheric.dev](https://exoatmospheric.dev)
+- **Links** — [heliospheresecurity.com](https://heliospheresecurity.com) · [exoatmospheric.dev (Blog)](https://exoatmospheric.dev)
